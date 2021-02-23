@@ -11,10 +11,15 @@
     - CSS에는 존재하지 않는 Mixin 등의 강력한 기능을 활용하여 CSS 유지보수 편의성을 큰 폭으로 향상시킬 수 있다.
 
 ### 2. 설치
-`npm i -g sass`로 `sass`모듈을 전역 설치를 해준다!   
-`sass --version` 해주면 설치된 sass의 버전정보를 가져온다.  
-(왜 난 Ruby sass로 설치된거지..?)
-
+- `npm i -g sass`로 `sass`모듈을 전역 설치를 해준다!   
+- `sass --version` 해주면 설치된 sass의 버전정보를 가져온다.   
+    - `1.32.8 compiled with dart2js 2.10.5` 이렇게 나오면 성공!    
+    - 몇 시간 전까지 `Ruby Sass 3.5.6`이 나왔었음.
+        - 이 문제는 예전에 jeykll로 블로그 만들어보려다가      
+            jeykll bundler에서 같이 설치된 것 같다. (작업 노트북에 ruby도 설치되어 있는 상태)   
+        - 먼저, 전역 설치되어 있던 sass를 제거해준 후 (`npm uninstall -g sass`)   
+            `gem uninstall sass`를 통해 기존 설치되어있던 ruby sass를 제거.   
+            다시 `npm i -g sass` 해주어 설치를 하니 `sass --version`를 입력하니 제대로 된 값이 나온다!
 
 ### 3. 트랜스파일링
 #### 1) 명령어 (터미널 창에서!!)
