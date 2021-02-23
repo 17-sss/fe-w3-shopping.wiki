@@ -1,4 +1,4 @@
-## FE08 3주차 - 쇼핑하우 : SASS
+## FE08 3주차 - 쇼핑하우 : SASS - 개념, 설치, 트랜스파일링
 
 <!-- <span style="color: magenta"></span> -->
 
@@ -53,14 +53,9 @@
 - 예시   
     `$ sass --watch --style compressed src/sass:public/stylesheets`
 
-### 4. 문법
--- 작성해야함
-
 <hr/>
 
 ### **참고 링크**
 - [Sass의 소개, 설치와 간단한 명령어 사용법](https://poiemaweb.com/sass-basics)
 - [Sass(SCSS) 완전 정복!](https://heropy.blog/2018/01/31/sass/)
 - [[사스(Sass)] Sass 기본 사용법 (컴파일 및 명령어)](https://i-fiction.tistory.com/9)
-- [<SASS> sass의 기본 문법 6가지](https://grace-go.tistory.com/57)
-
