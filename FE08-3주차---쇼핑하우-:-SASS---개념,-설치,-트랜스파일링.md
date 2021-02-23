@@ -11,8 +11,10 @@
     - CSS에는 존재하지 않는 Mixin 등의 강력한 기능을 활용하여 CSS 유지보수 편의성을 큰 폭으로 향상시킬 수 있다.
 
 ### 2. 설치
-`npm i -g sass`로 `sass`모듈을 전역 설치를 해준다!
-- **+** ruby가 깔려있어야 된다는 말도 있던데, 이미 깔려있으니.. 잠시 pass!
+`npm i -g sass`로 `sass`모듈을 전역 설치를 해준다!   
+`sass --version` 해주면 설치된 sass의 버전정보를 가져온다.  
+(왜 난 Ruby sass로 설치된거지..?)
+
 
 ### 3. 트랜스파일링
 #### 1) 명령어 (터미널 창에서!!)
@@ -56,6 +58,7 @@
 <hr/>
 
 ### **참고 링크**
+- [Sass 공식 사이트](https://sass-lang.com/)
 - [Sass의 소개, 설치와 간단한 명령어 사용법](https://poiemaweb.com/sass-basics)
 - [Sass(SCSS) 완전 정복!](https://heropy.blog/2018/01/31/sass/)
 - [[사스(Sass)] Sass 기본 사용법 (컴파일 및 명령어)](https://i-fiction.tistory.com/9)
