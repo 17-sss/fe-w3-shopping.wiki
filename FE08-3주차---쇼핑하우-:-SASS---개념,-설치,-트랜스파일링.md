@@ -60,10 +60,23 @@
 - 예시   
     `$ sass --watch --style compressed src/sass:public/stylesheets`
 
-<hr/>
-
 ### **참고 링크**
 - [Sass 공식 사이트](https://sass-lang.com/)
 - [Sass의 소개, 설치와 간단한 명령어 사용법](https://poiemaweb.com/sass-basics)
 - [Sass(SCSS) 완전 정복!](https://heropy.blog/2018/01/31/sass/)
 - [[사스(Sass)] Sass 기본 사용법 (컴파일 및 명령어)](https://i-fiction.tistory.com/9)
+
+<hr/>
+
+### 오늘의 작업
+- 오늘은 SASS와 열심히 씨름을 한 것 같다..   
+    열심히 SASS 설치를 하고, 트랜스파일링이 안돼서 몇시간을 맴돌고 있었고   
+    분명 디렉토리가 맞는데 아니라고하니 의문을 가지고 다시 열심히 바꿔서 써보다가 해결.   
+    (하지만 불안정.. 아래 글에서 해결됨!)  
+- 그리고 계속!!!!! sass를 설치했는데 Dart-sass가 아닌 Ruby-sass로 나오는 것..   
+    **위 글에서 썼듯,** 
+    예전에 설치해둔 jeykll bundler에서 같이 설치되었거나   
+    Ruby를 설치하면서 Ruby-sass 로컬에 자동 설치된 것 같았다 (그것도 구버전으로..)   
+    그래서 직접 `gem uninstall sass`를 해주니 기존에 있던 Ruby-sass가 제거됨!   
+    그 후, 다시 npm global로 sass를 설치했더니 아주 잘되고..   
+    계속 트랜스파일링 안되는 것도 안정화되었다.
