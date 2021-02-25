@@ -3,19 +3,19 @@
 <br/>
 
 ### **1**. 이벤트 버블링. 이벤트 델리게이션 기법
-<span style="color: skyblue; font-weight: bold">이벤트 버블링</span>   
+**이벤트 버블링**      
     이벤트 버블링은 하위태그에서 발생한 이벤트를 상위태그에서 감지하는 것으로   
     `table > tbody > tr > td` 와 같은 태그 계층 구조에서 td에서 발생한 이벤트를   
     table 태그나 tbody 태그 등에서 감지할 수 있게 하는것이 이벤트 버블링.
 
     
-<span style="color: skyblue; font-weight: bold">이벤트 델리게이션 기법을 사용해야 할 때는?</span>   
+**이벤트 델리게이션 기법을 사용해야 할 때는?**      
     만약 많은 요소에 이벤트를 설정해주어야 한다면,   
     브라우저는 이벤트 발생 유무를 감지하기 위해 자원을 소모하는데 이벤트 갯수가 많아질수록   
     모니터링이 많아져 브라우저 성능은 저하하게 되므로 너무 많은 이벤트를 사용하면 안됨!
 
 
-<span style="color: skyblue; font-weight: bold">이벤트 델리게이션 패턴 적용 예시</span>   
+**이벤트 델리게이션 패턴 적용 예시**   
 
 ```js
 const ul = document.querySelector("ul");
@@ -31,7 +31,7 @@ ul.addEventListener("click", (e) => {
 <br/>
 
 ### **2**. CSS transform / transition
-<span style="color: skyblue; font-weight: bold">transform</span>  
+**transform**   
 
 - rotate 회전   
     각도의 범위는 0~360도. 마이너스 각도는 시계 반대 방향으로 회전   
@@ -61,7 +61,7 @@ ul.addEventListener("click", (e) => {
     transform:translateX(10px);
     ```
 
-<span style="color: skyblue; font-weight: bold">transition</span>   
+**transition**   
 마우스를 클릭하거나 hover 상태에 변화를 줌   
 
 - transition-property: 색상이나 위치 등 변화의 대상이 되는 css 속성 지정
@@ -69,7 +69,7 @@ ul.addEventListener("click", (e) => {
 - transition-delay: 변화되기 전 시간을 초단위로 지정
 - transition-timing-function: 진행시간 (속성값은 animation 속도형태 속성과 동일)
 
-한 줄 정의 예시      
+_한 줄 정의 예시_      
 ```css
 transition: opacity 2s 1s ease;
 /* transition-property : opaticy */
