@@ -83,6 +83,7 @@ transition: opacity 2s 1s ease;
 ### **참고자료 및 링크**
 - 크롱의 학습자료!! ⭐️⭐️⭐️⭐️
 - [[javascript] 이벤트 델리게이션 패턴](https://sub0709.tistory.com/14)
+- [css3 animation / tranform / transition](https://bbol-world.tistory.com/65)
 
 <hr/>
 
